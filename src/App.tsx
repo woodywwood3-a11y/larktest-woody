@@ -7,6 +7,7 @@ const Lines = React.lazy(() => import('./pages/Lines'));
 const Equipment = React.lazy(() => import('./pages/Equipment'));
 const Quality = React.lazy(() => import('./pages/Quality'));
 const Orders = React.lazy(() => import('./pages/Orders'));
+const DashboardEdit = React.lazy(() => import('./pages/DashboardEdit'));
 
 const Loading = () => (
   <div className="flex items-center justify-center h-full text-text-secondary">
@@ -26,6 +27,7 @@ export default function App() {
             <Route path="/equipment" element={<Equipment />} />
             <Route path="/quality" element={<Quality />} />
             <Route path="/orders" element={<Orders />} />
+            <Route path="/dashboard-edit" element={<DashboardEdit />} />
           </Route>
         </Routes>
       </Suspense>

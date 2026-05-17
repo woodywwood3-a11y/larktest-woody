@@ -20,10 +20,10 @@ interface SelectProps {
 }
 
 const Select: React.FC<SelectProps> = ({ label, value, options, onChange }) => {
-  const handleChange = (val: string) => {
+  const handleChange = (val: string | null) => {
     if (val === "__all__") {
       onChange("");
-    } else {
+    } else if (val) {
       onChange(val);
     }
   };
